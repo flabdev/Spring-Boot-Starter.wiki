@@ -46,7 +46,7 @@ dependencyManagement {
 
 
 
-How to use Testcontainers?
+**How to use Testcontainers?**
 Testcontainers library can be used to spin up desired services as docker containers and run tests against those services. We can use our testing library lifecycle hooks to start/stop containers using Testcontainers API.
 
 @SpringBootTest(webEnvironment = SpringBootTest.WebEnvironment.RANDOM_PORT)
