@@ -1,16 +1,27 @@
 # Spring Boot Starter Project Setup
 ### # # In this Project We are setting spring boot project from scratch###
-### # # List of Tools that we are using in this project
-### Gradle- as build tool.
-### Jacoco- for Code coverage
-### Sonarqube- for static code analysis
-### lombock- an annotation-based java library that allows you to reduce boilerplate code.
-### log4j- as logging tool, To monitor the state of our application
-### junit- for unit testing.
-### mockito- Unit Test rest API testing 
-### PACT - The pact provides a mechanism for creating a contract between a service consumer and a service provider and then providing the tools to validate that the consumer and provider adhere to the contract independently of each other.
-### Test Container - Testcontainers library can be used to spin up desired services as docker containers and run tests against those services. We can use our testing library lifecycle hooks to start/stop containers using Testcontainers API.
-### Mysql - As Database
+Here I am building a simple spring boot gradle project using 
+relational database (MySql) and using sonarqube, 
+jacoco, junit, mockito, log4j, pact, project lombock,
+tools to help to comply with good programming practices 
+which improve the code quality, readability, re-usability, 
+and reduce the cost of development.
+
+Tools used With Version
+------------------------
+Java: 17
+
+SpringBoot: 3.0.2
+
+Jacoco: 0.8.8
+
+Gradle: 8
+
+Sonarqube: 3.5.0.2730
+
+Junit: 5 
+
+logback:
 
 Project Overview
 ![image](https://user-images.githubusercontent.com/49537640/225215436-9152eb8f-343e-4b7b-a62b-7c820b35ad8c.png)
