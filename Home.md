@@ -1,6 +1,6 @@
 # Spring Boot Starter Project Setup
 ### # # In this Project We are setting spring boot project from scratch###
-Here I am building a simple spring boot gradle project using 
+Here we are  building a simple spring boot gradle project using 
 relational database (MySql) and using sonarqube, 
 jacoco, junit, mockito, log4j, pact, project lombock,
 tools to help to comply with good programming practices 
@@ -26,7 +26,7 @@ logback:
 Project Overview
 ![image](https://user-images.githubusercontent.com/49537640/225215436-9152eb8f-343e-4b7b-a62b-7c820b35ad8c.png)
 
-SonarQube is an open-source static code analysis tool that helps developers and development teams to manage code quality. It analyzes the source code of your application to identify issues such as bugs, vulnerabilities, code smells, and other potential problems.
+**SonarQube** is an open-source static code analysis tool that helps developers and development teams to manage code quality. It analyzes the source code of your application to identify issues such as bugs, vulnerabilities, code smells, and other potential problems.
 
 SonarQube works by running a set of plugins that perform code analysis and provide feedback on code quality. These plugins can be configured to enforce specific coding standards. 
  
