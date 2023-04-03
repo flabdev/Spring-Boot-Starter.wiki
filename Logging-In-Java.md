@@ -18,13 +18,11 @@ Currently, Spring Boot comes with libraries for Java Util Logging (JUL), Log4J2 
 
 Since Spring Boot uses SLF4J for public APIs, we can declare a logger using SLF4J API. Please find below the example:
 
-![image](https://user-images.githubusercontent.com/47587252/225297374-aab1b0a2-bb1c-49eb-8d0d-5340c7109bfd.png)
-
+![image](https://user-images.githubusercontent.com/47587252/229472722-b2564c3b-7850-4961-9cea-a66cebdd674a.png)
 
 Output of the above code:
 
-![image](https://user-images.githubusercontent.com/47587252/225297421-2a5a84b3-c679-4700-ae40-67006b33ca5d.png)
-
+![image](https://user-images.githubusercontent.com/47587252/229472618-59288665-e504-4209-94ea-98f291044f5a.png)
 
 As we see in the output, only logging messages written in the levels INFO, WARN and ERROR are outputted to the console. It is because the default log level used by Spring Boot is INFO. 
 
