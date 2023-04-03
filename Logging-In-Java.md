@@ -70,8 +70,7 @@ Please find below the simple logback.xml which includes two MDC values, "id" and
 
 	We can add MDC values by calling the MDC.put() method with the key-value pairs you want to add. For example:
 
-![image](https://user-images.githubusercontent.com/47587252/225297679-16fb7c9a-a1e3-4d1f-bdf6-07c09d6739b6.png)
-
+![image](https://user-images.githubusercontent.com/47587252/229474899-ebe34329-e1cb-4541-9d51-feeaf985dd5a.png)
 
 	This will generates the below output:
 ![image](https://user-images.githubusercontent.com/47587252/229471960-1eaa50aa-60c3-4221-a54e-c8527869b928.png)
