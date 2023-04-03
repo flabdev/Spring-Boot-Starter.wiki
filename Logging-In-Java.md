@@ -74,7 +74,6 @@ Please find below the simple logback.xml which includes two MDC values, userId a
 
 
 	This will generates the below output:
-
-![image](https://user-images.githubusercontent.com/47587252/225297733-9181c3d7-06fd-43bc-99c1-57eed7d78f91.png)
+![image](https://user-images.githubusercontent.com/47587252/229471960-1eaa50aa-60c3-4221-a54e-c8527869b928.png)
 
 
