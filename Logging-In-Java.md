@@ -47,7 +47,8 @@ That means we can specify different log levels for different loggers, depending 
 To apply customizations to logback beyond those that can be achieved with application.properties, we will need to add a standard logback configuration file. 
 We can add a logback.xml or logback-spring.xml file to the "src/main/resources" directory of your project. Spring Boot will automatically detect it and use it to configure the logging system.
 Here's an example of a basic "logback.xml" file:
-![image](https://user-images.githubusercontent.com/47587252/225297558-5fe1302e-1b8c-4c6a-a800-3ee9b354a089.png)
+
+![image](https://user-images.githubusercontent.com/47587252/229474569-9f0e8e8b-ea00-4df7-bbef-c1fa0d632dd9.png)
 
 The log pattern is defined within the <Pattern> element of the <layout> element. The %d, %thread, %level, %logger, and %msg are placeholders that will be replaced with the corresponding information when a log message is logged.
 Here's a breakdown of the placeholders used in the log pattern:
@@ -60,8 +61,9 @@ Here's a breakdown of the placeholders used in the log pattern:
 # Mapped Diagnostic Context (MDC) - Improved Java Logging 
 Mapped Diagnostic Context (MDC) provides a way to enrich log messages with information that could be unavailable in the scope where the logging actually occurs but that can be indeed useful to better track the execution of the program.
 Logback provides MDC as a built-in feature, allowing you to add key-value pairs to the MDC map and include them in log messages.
-Please find below the simple logback.xml which includes two MDC values, userId and requestId, in the log message format.
-![image](https://user-images.githubusercontent.com/47587252/225297621-3b219f0f-f5a9-4f60-b602-88093eabd4d9.png)
+Please find below the simple logback.xml which includes two MDC values, "id" and "requestId", in the log message format.
+
+![image](https://user-images.githubusercontent.com/47587252/229474088-5aba13be-15d1-4527-87a7-0091634c80d3.png)
 
 
 
