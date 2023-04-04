@@ -86,6 +86,6 @@ Now navigate to the project root directory using cmd prompt and execute the comm
 ![image](https://user-images.githubusercontent.com/42735860/228192015-009bafff-ac66-4242-8a93-bd6cfcafa4c5.png)
 
 
-A report will be generated with the errors. You can open the error report file (**java-project-checkstyle/build/reports/pmd/main.html**) and check what are the errors you have encountered in your Java file. When you open the report file main.html then you see errors encountered.
+A report will be generated with the errors. You can open the error report file (**java-project-pmd/build/reports/pmd/main.html**) and check what are the errors you have encountered in your Java file. When you open the report file main.html then you see errors encountered.
 
 Based on the error report, one  can help to comply with good programming practices which improve the code quality, readability, re-usability, and reduce the cost of development.
