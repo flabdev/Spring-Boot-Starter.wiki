@@ -95,16 +95,14 @@ The format "yyyy-MM-dd HH:mm:ss" is a commonly used format for representing date
 
 The **DAYS** constant is an array of strings that contains the names of the days, and the remaining constants are integers that correspond to each day of the week. This class provides a convenient way to refer to days of the week in your code, using the constants instead of hard-coded values or strings.
 
+Below is the explanation of Each Method in **StringUtil.java** class
 
+This **StringUtil** class provides some utility methods for working with strings:
 
+The **isNullOrEmpty** method checks if a string is null or empty.
 
+The **join** method joins an array of strings into a single string, separated by a delimiter.
 
+The **toTitleCase** method converts a string to title case (i.e., capitalizes the first letter of each word).
 
-
-
-
-
-
-
-
-
+Each method is marked as public static, which means that they can be called from other classes without creating an instance of the StringUtil class. The class is also marked as final, which means that it cannot be subclassed. This is a common practice for utility classes, as they usually don't need to be subclassed.
