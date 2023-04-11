@@ -93,7 +93,7 @@ In this class we have defines a constant string **UTC_DATE_FORMAT** which specif
 
 The format "yyyy-MM-dd HH:mm:ss" is a commonly used format for representing dates and times in many computer systems. The format string consists of various placeholders (such as yyyy for the year, MM for the month, dd for the day, HH for the hour, mm for the minute, and ss for the second) that are replaced with the actual values of the date and time being represented.
 
-The DAYS constant is an array of strings that contains the names of the days, and the remaining constants are integers that correspond to each day of the week. This class provides a convenient way to refer to days of the week in your code, using the constants instead of hard-coded values or strings.
+The **DAYS** constant is an array of strings that contains the names of the days, and the remaining constants are integers that correspond to each day of the week. This class provides a convenient way to refer to days of the week in your code, using the constants instead of hard-coded values or strings.
 
 
 
