@@ -66,7 +66,43 @@ This method takes an email address as a string input and returns true if the inp
 
 This method generates a random long value between 100,000 and 999,999 and returns the generated value.
 
-3. 
+3. **public static String getStackTrace(Throwable t)**
+
+This method takes a Throwable object as input and returns a string containing the stack trace of the exception. It uses a StringWriter and a PrintWriter to capture the stack trace into a string.
+
+4. **public static boolean checkIfStringConatinsNumber(String s)**
+
+This method checks if the input string contains any digit characters. It uses a regular expression to match the pattern.
+
+5. **public static boolean checkIfStringConatinsAlphabets(String s)**
+
+This method checks if the input string contains any alphabetic characters. It uses a regular expression to match the pattern.
+
+6. **public static boolean checkIfStringConatinsSpecialCharacters(String s)** 
+
+This method checks if the input string contains any special characters (non-alphanumeric characters). It uses a regular expression to match the pattern.
+
+7. **public static boolean checkIfNameIsValid(String s)** 
+
+This method checks if the input string contains only alphabetic characters and spaces. It uses a regular expression to match the pattern
+
+
+Below is the explanation of Each Method in **Constants.java** class
+
+In this class we have defines a constant string **UTC_DATE_FORMAT** which specifies the format for representing dates and times in UTC (Coordinated Universal Time) as a string.
+
+The format "yyyy-MM-dd HH:mm:ss" is a commonly used format for representing dates and times in many computer systems. The format string consists of various placeholders (such as yyyy for the year, MM for the month, dd for the day, HH for the hour, mm for the minute, and ss for the second) that are replaced with the actual values of the date and time being represented.
+
+The DAYS constant is an array of strings that contains the names of the days, and the remaining constants are integers that correspond to each day of the week. This class provides a convenient way to refer to days of the week in your code, using the constants instead of hard-coded values or strings.
+
+
+
+
+
+
+
+
+
 
 
 
